@@ -14,7 +14,6 @@ from pydantic import BaseModel
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 ADMIN_SECRET = os.environ.get("ADMIN_SECRET", "my_secret_admin_123")
 MODEL_NAME = "gemini-3.5-flash-lite"
-
 COST_PER_CODING = 25  # 25 tokens per coding question
 COST_PER_MCQ = 5      # 5 tokens per MCQ
 DB_FILE = "tokens.db"
